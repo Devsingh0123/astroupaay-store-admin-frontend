@@ -20,11 +20,11 @@ const jetBrainsMono = localFont({
 
 export const metadata: Metadata = {
   title: {
-    default: "Japaika Admin",
-    template: "%s | Japaika Admin",
+    default: "AstroUpaay Admin",
+    template: "%s | AstroUpaay Admin",
   },
   description:
-    "Internal commerce operations portal for Japaika e-commerce administration.",
+    "Internal commerce operations portal for AstroUpaay e-commerce administration.",
   robots: {
     index: false,
     follow: false,

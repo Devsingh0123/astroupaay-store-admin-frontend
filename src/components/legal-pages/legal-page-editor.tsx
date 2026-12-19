@@ -252,7 +252,7 @@ function LegalPageEditorForm({
   const displaySeoDesc =
     watchedSeoDescription.trim() ||
     watchedSummary.trim() ||
-    "Storefront legal & policy document on Japaika.";
+    "Storefront legal & policy document on AstroUpaay.";
 
   return (
     <div className="space-y-6">
@@ -712,10 +712,10 @@ function LegalPageEditorForm({
                   Search snippet
                 </p>
                 <p className="truncate text-xs font-semibold text-info">
-                  {displaySeoTitle} | Japaika
+                  {displaySeoTitle} | AstroUpaay
                 </p>
                 <p className="truncate font-mono text-[0.68rem] text-success">
-                  https://japaika.com/legal/{computedSlug}
+                  https://astroupaay.com/legal/{computedSlug}
                 </p>
                 <p className="mt-0.5 line-clamp-2 text-[0.7rem] text-muted-foreground">
                   {displaySeoDesc}

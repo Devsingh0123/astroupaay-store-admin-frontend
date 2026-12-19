@@ -1,6 +1,6 @@
-# Japaika Admin Frontend (`admin-frontend/`)
+# AstroUpaay Admin Frontend (`admin-frontend/`)
 
-Internal administrative portal for the **Japaika E-commerce** platform, built with Next.js App Router, strict TypeScript, Tailwind CSS v4, and shadcn/ui (`base-nova` on `@base-ui/react`).
+Internal administrative portal for the **AstroUpaay Store** e-commerce platform, built with Next.js App Router, strict TypeScript, Tailwind CSS v4, and shadcn/ui (`base-nova` on `@base-ui/react`).
 
 ## Stack
 

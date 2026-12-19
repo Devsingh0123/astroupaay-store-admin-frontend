@@ -9,7 +9,7 @@ import { Card, CardContent } from "@/components/ui/card";
 
 export const metadata: Metadata = {
   title: "Sign in",
-  description: "Sign in to the Japaika E-commerce administrative portal.",
+  description: "Sign in to the AstroUpaay E-commerce administrative portal.",
 };
 
 interface LoginPageProps {
@@ -26,7 +26,7 @@ export default async function LoginPage({ searchParams }: LoginPageProps) {
     <div className="grid min-h-screen flex-1 bg-background lg:grid-cols-[1.05fr_1fr]">
       {/* Cohesive Brand Anchor Panel — shares exact Admin Sidebar surface tokens */}
       <aside
-        aria-label="Japaika Admin Portal overview"
+        aria-label="AstroUpaay Admin Portal overview"
         className="relative hidden flex-col justify-between overflow-hidden border-r border-sidebar-border bg-sidebar p-12 text-sidebar-foreground lg:flex"
       >
         <div className="relative z-10 flex items-center justify-between gap-4">
@@ -55,18 +55,18 @@ export default async function LoginPage({ searchParams }: LoginPageProps) {
             aria-hidden="true"
           />
           <span>
-            Restricted to provisioned Japaika staff with role-based access
+            Restricted to provisioned AstroUpaay staff with role-based access
             control.
           </span>
         </div>
 
-        {/* Quiet architectural lotus watermark */}
+        {/* Quiet architectural emblem watermark */}
         <div
           aria-hidden="true"
           className="pointer-events-none absolute -right-28 -bottom-28 size-[420px] opacity-[0.06] select-none"
         >
           <Image
-            src="/japaikaLogo.svg"
+            src="/astroupaayEmblem.svg"
             alt=""
             width={420}
             height={420}
@@ -100,7 +100,7 @@ export default async function LoginPage({ searchParams }: LoginPageProps) {
               <CardContent className="space-y-6 p-6 sm:p-8">
                 <div className="space-y-1.5">
                   <h1 className="text-[1.375rem] font-semibold tracking-[-0.02em] text-foreground">
-                    Sign in to Japaika Admin
+                    Sign in to AstroUpaay Admin
                   </h1>
                   <p className="text-sm leading-6 text-muted-foreground">
                     Enter your provisioned administrator email and password to

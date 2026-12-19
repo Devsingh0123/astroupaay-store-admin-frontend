@@ -111,7 +111,7 @@ export function LoginForm({ returnTo }: LoginFormProps) {
           autoComplete="email"
           autoCapitalize="none"
           autoCorrect="off"
-          placeholder="admin@japaika.com"
+          placeholder="admin@astroupaay.com"
           disabled={pending}
           aria-invalid={Boolean(errors.email)}
           aria-describedby={errors.email ? "admin-email-error" : undefined}

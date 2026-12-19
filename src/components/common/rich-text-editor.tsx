@@ -204,7 +204,7 @@ function LinkEditorDialog({
                   handleApply();
                 }
               }}
-              placeholder="https://japaika.com/contact or mailto:support@japaika.com"
+              placeholder="https://astroupaay.com/contact or mailto:support@astroupaay.com"
               autoFocus
             />
           </FormField>

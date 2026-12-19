@@ -95,7 +95,7 @@ export function AdminTopbar({
               href="/"
               className="hidden text-muted-foreground transition-colors hover:text-foreground sm:inline"
             >
-              Japaika Admin
+              AstroUpaay Admin
             </Link>
             {breadcrumbs.map((crumb, index) => {
               const isLast = index === breadcrumbs.length - 1;

@@ -354,7 +354,7 @@ export function CategoriesManager() {
             description={
               hasActiveFilters
                 ? "Adjust your search terms or filters to find the category you are looking for."
-                : "Create your first top-level category to begin organizing the Japaika catalog."
+                : "Create your first top-level category to begin organizing the AstroUpaay catalog."
             }
             action={
               hasActiveFilters ? (

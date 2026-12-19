@@ -10,9 +10,27 @@ interface BrandMarkProps {
 }
 
 const SIZE_MAP = {
-  sm: { emblem: 26, wordmarkWidth: 72, wordmarkHeight: 22 },
-  md: { emblem: 32, wordmarkWidth: 88, wordmarkHeight: 28 },
-  lg: { emblem: 40, wordmarkWidth: 112, wordmarkHeight: 35 },
+  sm: {
+    emblem: 26,
+    logoWidth: 67,
+    logoHeight: 28,
+    logoClass: "h-7 w-[67px]",
+    wordmarkClass: "text-[0.9375rem]",
+  },
+  md: {
+    emblem: 32,
+    logoWidth: 86,
+    logoHeight: 36,
+    logoClass: "h-9 w-[86px]",
+    wordmarkClass: "text-[1.0625rem]",
+  },
+  lg: {
+    emblem: 40,
+    logoWidth: 106,
+    logoHeight: 44,
+    logoClass: "h-11 w-[106px]",
+    wordmarkClass: "text-[1.1875rem]",
+  },
 } as const;
 
 export function BrandMark({
@@ -24,33 +42,79 @@ export function BrandMark({
 }: BrandMarkProps) {
   const dimensions = SIZE_MAP[size];
 
-  return (
-    <div
-      className={cn("inline-flex items-center gap-2 select-none", className)}
-    >
-      <Image
-        src="/japaikaLogo.svg"
-        alt="Japaika emblem"
-        width={dimensions.emblem}
-        height={dimensions.emblem}
-        priority={priority}
-        className="shrink-0"
-      />
-      {showWordmark ? (
+  if (!showWordmark) {
+    return (
+      <div className={cn("inline-flex items-center select-none", className)}>
         <Image
-          src="/japaikaName.svg"
-          alt="Japaika"
-          width={dimensions.wordmarkWidth}
-          height={dimensions.wordmarkHeight}
+          src="/astroupaayEmblem.svg"
+          alt="AstroUpaay emblem"
+          width={dimensions.emblem}
+          height={dimensions.emblem}
           priority={priority}
-          className={cn(
-            "shrink-0 object-contain",
-            tone === "on-dark"
-              ? "brightness-[2] contrast-110"
-              : "dark:brightness-[1.95] dark:contrast-110"
-          )}
+          className="shrink-0 object-contain"
         />
-      ) : null}
+      </div>
+    );
+  }
+
+  if (tone === "on-dark") {
+    return (
+      <div
+        className={cn("inline-flex items-center gap-2 select-none", className)}
+      >
+        <Image
+          src="/astroupaayEmblem.svg"
+          alt=""
+          aria-hidden="true"
+          width={dimensions.emblem}
+          height={dimensions.emblem}
+          priority={priority}
+          className="shrink-0 object-contain"
+        />
+        <span
+          className={cn(
+            "font-semibold tracking-[-0.015em] text-white",
+            dimensions.wordmarkClass
+          )}
+        >
+          AstroUpaay
+        </span>
+      </div>
+    );
+  }
+
+  return (
+    <div className={cn("inline-flex items-center select-none", className)}>
+      <Image
+        src="/astroupaayLogo.svg"
+        alt="AstroUpaay"
+        width={dimensions.logoWidth}
+        height={dimensions.logoHeight}
+        priority={priority}
+        className={cn(
+          dimensions.logoClass,
+          "shrink-0 object-contain dark:hidden"
+        )}
+      />
+      <span className="hidden items-center gap-2 dark:inline-flex">
+        <Image
+          src="/astroupaayEmblem.svg"
+          alt=""
+          aria-hidden="true"
+          width={dimensions.emblem}
+          height={dimensions.emblem}
+          priority={priority}
+          className="shrink-0 object-contain"
+        />
+        <span
+          className={cn(
+            "font-semibold tracking-[-0.015em] text-foreground",
+            dimensions.wordmarkClass
+          )}
+        >
+          AstroUpaay
+        </span>
+      </span>
     </div>
   );
 }

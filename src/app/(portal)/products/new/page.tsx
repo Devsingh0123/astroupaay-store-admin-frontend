@@ -11,7 +11,7 @@ export default function NewProductPage() {
     return (
       <AccessDenied
         title="Product creation restricted"
-        description="You need the products:create permission to create new products in the Japaika catalog."
+        description="You need the products:create permission to create new products in the AstroUpaay catalog."
         requiredPermissions={["products:create"]}
       />
     );

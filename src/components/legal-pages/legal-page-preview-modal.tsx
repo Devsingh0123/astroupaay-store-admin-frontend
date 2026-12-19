@@ -68,7 +68,7 @@ export function LegalPagePreviewModal({
   const displaySeoDesc =
     previewData?.seoDescription?.trim() ||
     previewData?.summary?.trim() ||
-    "Storefront legal & policy page on Japaika.";
+    "Storefront legal & policy page on AstroUpaay.";
 
   return (
     <Dialog
@@ -86,7 +86,7 @@ export function LegalPagePreviewModal({
             </DialogTitle>
             <DialogDescription>
               Sanitized preview matching the HTML structure published to the
-              Japaika storefront.
+              AstroUpaay storefront.
             </DialogDescription>
           </div>
           <DialogClose
@@ -173,10 +173,10 @@ export function LegalPagePreviewModal({
                 </p>
                 <div className="space-y-1">
                   <p className="truncate text-sm font-semibold text-info">
-                    {displaySeoTitle} | Japaika
+                    {displaySeoTitle} | AstroUpaay
                   </p>
                   <p className="truncate font-mono text-xs text-success">
-                    https://japaika.com/legal/{displaySlug}
+                    https://astroupaay.com/legal/{displaySlug}
                   </p>
                   <p className="line-clamp-2 text-xs leading-5 text-muted-foreground">
                     {displaySeoDesc}

@@ -38,7 +38,7 @@ export function SidebarNavContent({
         <Link
           href="/"
           onClick={onNavigate}
-          aria-label="Japaika Admin Overview"
+          aria-label="AstroUpaay Admin Overview"
           className="inline-flex items-center rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sidebar-ring"
         >
           <BrandMark size="sm" showWordmark={!collapsed} priority />

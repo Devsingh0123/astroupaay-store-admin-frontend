@@ -513,7 +513,7 @@ export function ProductsManager() {
             description={
               hasActiveFilters
                 ? "Try adjusting your search terms, status, category, or stock filters."
-                : "Create your first product to start building the Japaika catalog."
+                : "Create your first product to start building the AstroUpaay catalog."
             }
             action={
               hasActiveFilters ? (

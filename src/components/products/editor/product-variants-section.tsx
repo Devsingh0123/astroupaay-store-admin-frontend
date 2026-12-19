@@ -582,7 +582,7 @@ export function ProductVariantsSection({
               >
                 <Input
                   id="simple-sku"
-                  placeholder="e.g. JPK-RUDRA-01"
+                  placeholder="e.g. AUP-RUDRA-01"
                   className="font-mono uppercase"
                   aria-invalid={Boolean(errors.variants?.[0]?.sku)}
                   {...register("variants.0.sku")}

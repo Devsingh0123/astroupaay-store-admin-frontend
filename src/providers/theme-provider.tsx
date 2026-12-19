@@ -13,7 +13,7 @@ import {
 export type ThemePreference = "light" | "dark" | "system";
 export type ResolvedTheme = "light" | "dark";
 
-export const THEME_STORAGE_KEY = "japaika-admin-theme";
+export const THEME_STORAGE_KEY = "astroupaay-admin-theme";
 
 /**
  * Synchronous pre-hydration script placed in RootLayout <head> to prevent
@@ -21,7 +21,7 @@ export const THEME_STORAGE_KEY = "japaika-admin-theme";
  */
 export const THEME_INIT_SCRIPT = `(function(){try{var k='${THEME_STORAGE_KEY}';var s=localStorage.getItem(k);var t=(s==='light'||s==='dark'||s==='system')?s:'system';var d=t==='dark'||(t==='system'&&window.matchMedia('(prefers-color-scheme: dark)').matches);var r=document.documentElement;r.classList.toggle('dark',d);r.style.colorScheme=d?'dark':'light';}catch(e){}})();`;
 
-const THEME_CHANGE_EVENT = "japaika-theme-change";
+const THEME_CHANGE_EVENT = "astroupaay-theme-change";
 
 function isValidTheme(value: string | null): value is ThemePreference {
   return value === "light" || value === "dark" || value === "system";

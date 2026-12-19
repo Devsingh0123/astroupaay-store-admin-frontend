@@ -139,7 +139,7 @@ function CreateAdminBody({
             <Input
               id="create-admin-email"
               type="email"
-              placeholder="ananya@japaika.com"
+              placeholder="ananya@astroupaay.com"
               disabled={isSubmitting}
               {...register("email")}
             />
