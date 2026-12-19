@@ -38,6 +38,7 @@ yarn-error.log*
 
 # documentation & agent files (keep only README.md)
 .agents/
+.github/
 skills-lock.json
 docs/
 AGENTS.md
