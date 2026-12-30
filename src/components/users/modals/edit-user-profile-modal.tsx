@@ -179,7 +179,7 @@ function EditUserProfileBody({
           <Input
             id="edit-user-phone"
             type="tel"
-            placeholder="+91 9876543210"
+            placeholder="9315550996"
             disabled={isBusy}
             aria-invalid={Boolean(errors.phone)}
             {...register("phone")}
