@@ -408,9 +408,9 @@ function BannerFormBody({ banner, onClose }: BannerFormBodyProps) {
                   fileSizeBytes={mobileFile?.size ?? null}
                   previewAlt="Mobile banner preview"
                   currentImageLabel="Current mobile image"
-                  previewClassName="size-20"
+                  previewClassName="h-20 w-16"
                   allowRemove
-                  helperText="Optional square artwork for small screens."
+                  helperText="Optional portrait artwork for small screens."
                   guidelines={UPLOAD_SPECS.bannerMobile}
                   error={mobileImageError}
                   disabled={pending}

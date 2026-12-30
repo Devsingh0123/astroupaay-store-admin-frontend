@@ -58,8 +58,8 @@ export const UPLOAD_SPECS = {
     maxSize: "5 MB",
   },
   bannerMobile: {
-    recommendedDimensions: "900 × 900 px",
-    aspectRatio: "1:1 square",
+    recommendedDimensions: "800 × 1000 px",
+    aspectRatio: "4:5 portrait",
     formats: "JPEG, PNG, WebP, AVIF",
     maxSize: "5 MB",
     note: "Optional mobile crop; falls back to desktop image if omitted.",
