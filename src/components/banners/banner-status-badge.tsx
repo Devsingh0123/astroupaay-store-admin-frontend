@@ -89,7 +89,7 @@ export function BannerArtworkPreview({
     <div
       className={cn(
         "relative overflow-hidden rounded-xl border border-border bg-muted/50",
-        isMobile ? "mx-auto aspect-[4/5] w-full max-w-[280px]" : "aspect-[16/7] w-full",
+        isMobile ? "mx-auto aspect-square w-full max-w-[280px]" : "aspect-[8/3] w-full",
         className
       )}
     >

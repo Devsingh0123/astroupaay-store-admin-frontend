@@ -46,8 +46,8 @@ export const UPLOAD_SPECS = {
     note: "Used as the full-width desktop category banner. Keep the main subject centered.",
   },
   bannerHeroDesktop: {
-    recommendedDimensions: "1920 × 840 px",
-    aspectRatio: "16:7 wide landscape",
+    recommendedDimensions: "1600 × 600 px",
+    aspectRatio: "8:3 wide landscape",
     formats: "JPEG, PNG, WebP, AVIF",
     maxSize: "5 MB",
   },
@@ -58,8 +58,8 @@ export const UPLOAD_SPECS = {
     maxSize: "5 MB",
   },
   bannerMobile: {
-    recommendedDimensions: "800 × 1000 px",
-    aspectRatio: "4:5 portrait",
+    recommendedDimensions: "900 × 900 px",
+    aspectRatio: "1:1 square",
     formats: "JPEG, PNG, WebP, AVIF",
     maxSize: "5 MB",
     note: "Optional mobile crop; falls back to desktop image if omitted.",

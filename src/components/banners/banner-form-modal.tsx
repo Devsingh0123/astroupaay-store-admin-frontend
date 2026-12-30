@@ -382,7 +382,7 @@ function BannerFormBody({ banner, onClose }: BannerFormBodyProps) {
                   fileSizeBytes={desktopFile?.size ?? null}
                   previewAlt="Desktop banner preview"
                   currentImageLabel="Current desktop image"
-                  previewClassName="h-20 w-36"
+                  previewClassName="aspect-[8/3] w-36"
                   allowRemove={!isEditing}
                   helperText="Wide landscape artwork for desktop screens."
                   guidelines={
@@ -408,9 +408,9 @@ function BannerFormBody({ banner, onClose }: BannerFormBodyProps) {
                   fileSizeBytes={mobileFile?.size ?? null}
                   previewAlt="Mobile banner preview"
                   currentImageLabel="Current mobile image"
-                  previewClassName="h-20 w-16"
+                  previewClassName="size-20"
                   allowRemove
-                  helperText="Optional portrait artwork for small screens."
+                  helperText="Optional square artwork for small screens."
                   guidelines={UPLOAD_SPECS.bannerMobile}
                   error={mobileImageError}
                   disabled={pending}
